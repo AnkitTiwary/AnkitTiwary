@@ -12,7 +12,7 @@ Skillsets :     PowerBI(Desktop / Service) , Tableau(Desk/Server) | DATA ANALYTI
 
 Primary Domains : Analytics with (cloud|BI|ETL|SQL|Admin|Devops & Agile) 
 
-Industries : Life Sciences| *BFSI [Total Exp 4.2 Yrs]
+Industries : Life Sciences| *BFSI [Total Exp 7 Yrs]
 
 Thanks for considering visiting my profile , please check folder "Application Files" for all links to technical profiles and folder "Certificates" for functional profile.Pls visit the shared links for details & reference purposes, appreciate your gesture of time spent.  
 
